@@ -15,7 +15,7 @@ https://fpna-agent-platform.vercel.app/
 https://fpna-agent-platform.onrender.com/
 
 🎥 **Project Walkthrough Video**
-[https://www.loom.com/share/4937575d74594f1bbe21e46020aa0276](https://drive.google.com/file/d/1W4qwimv0IX779-0z6GWIhj6KpMBaJnlY/view?usp=sharing)
+https://drive.google.com/file/d/1W4qwimv0IX779-0z6GWIhj6KpMBaJnlY/view?usp=sharing
 
 ---
 

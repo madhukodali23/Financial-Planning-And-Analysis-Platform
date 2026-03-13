@@ -183,7 +183,7 @@ fpna-agent-platform
 ### Clone Repository
 
 ```
-git clone https://github.com/yourusername/fpna-agent-platform.git
+git clone [https://github.com/yourusername/fpna-agent-platform.git](https://github.com/madhukodali23/Financial-Planning-And-Analysis-Platform.git)
 cd fpna-agent-platform
 ```
 

@@ -9,7 +9,7 @@ The system integrates a **FastAPI backend, Neon PostgreSQL database, LLM agents,
 ## 🔴 Live Demo
 
 🌐 **Frontend Application (Vercel)**
-https://fpna-agent-platform.vercel.app/
+[https://fpna-agent-platform.vercel.app/](https://financial-planning-and-analysis-pla.vercel.app/)
 
 ⚙️ **Backend API (Render)**
 [https://fpna-agent-platform.onrender.com/](https://financial-planning-and-analysis-platform.onrender.com)

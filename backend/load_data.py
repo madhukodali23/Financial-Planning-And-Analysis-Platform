@@ -1,0 +1,3 @@
+from app.services.data_loader import load_historical_financials
+
+load_historical_financials("data/historical_financials/historical_financials.csv")

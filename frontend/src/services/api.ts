@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:8000",
+  baseURL: "https://financial-planning-and-analysis-platform.onrender.com",
 });
 
 export const runAnalysis = async (company: string) => {
